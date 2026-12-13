@@ -14,3 +14,9 @@ description = "Ignore test fixtures directory"
 paths = [
   '''(^|/)tests/fixtures/''',
 ]
+
+[[allowlists]]
+description = "Ignore repeated demo token pattern"
+regexes = [
+  '''INTERNAL_API_DEMO[A-Z0-9]{12}''',
+]
