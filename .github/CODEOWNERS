@@ -1,0 +1,6 @@
+# Protect security configs and workflows
+/.gitleaks.toml          @nghiasosinh
+/.gitleaksignore         @nghiasosinh
+/.pre-commit-config.yaml @nghiasosinh
+/.github/workflows/      @nghiasosinh
+/.github/CODEOWNERS      @nghiasosinh
